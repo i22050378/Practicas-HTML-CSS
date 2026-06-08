@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>08 - Imagenes</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* Estilo comun y sencillo para todas las practicas */
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+           margin: 0; color: #222; background: #fafafa; }
+    header.tema { background: #4a235a; color: #fff; padding: 18px 24px; }
+    header.tema h1 { margin: 0 0 4px; font-size: 22px; }
+    header.tema p { margin: 0; color: #e8def5; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 24px; }
+    .nota { background: #f3ecfb; border-left: 4px solid #7d3c98;
+            padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+    a.volver { display: inline-block; margin-top: 28px; color: #7d3c98; }
+  </style>
+</head>
+<body>
+  <header class="tema">
+    <h1>08. Imagenes</h1>
+    <p>Insertar y describir imagenes.</p>
+  </header>
+  <main>
+    <!-- src = ruta de la imagen, alt = texto alternativo -->
+    <p>Imagen desde una URL, con tamano definido:</p>
+    <img src="https://via.placeholder.com/300x160?text=HTML+y+CSS"
+         alt="Banner de ejemplo HTML y CSS" width="300" height="160">
+    <p>Tambien se puede usar una imagen local (en la misma carpeta):</p>
+    <img src="favicon.svg" alt="Icono local de ejemplo" width="64" height="64">
+    <div class="nota">Si la imagen no carga, se muestra el texto del atributo
+    <strong>alt</strong>. Por eso siempre debe describir la imagen.</div>
+    <a class="volver" href="index.html">&larr; Volver al indice</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>22 - JavaScript basico</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* Estilo comun y sencillo para todas las practicas */
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+           margin: 0; color: #222; background: #fafafa; }
+    header.tema { background: #4a235a; color: #fff; padding: 18px 24px; }
+    header.tema h1 { margin: 0 0 4px; font-size: 22px; }
+    header.tema p { margin: 0; color: #e8def5; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 24px; }
+    .nota { background: #f3ecfb; border-left: 4px solid #7d3c98;
+            padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+    a.volver { display: inline-block; margin-top: 28px; color: #7d3c98; }
+  </style>
+</head>
+<body>
+  <header class="tema">
+    <h1>22. JavaScript basico</h1>
+    <p>Un poco de interaccion con la pagina.</p>
+  </header>
+  <main>
+    <!-- <script> permite agregar comportamiento -->
+    <p>Contador sencillo:</p>
+    <p style="font-size:24px; font-weight:bold; color:#7d3c98;">
+      <span id="contador">0</span>
+    </p>
+    <button onclick="sumar()">Sumar 1</button>
+    <button onclick="reiniciar()">Reiniciar</button>
+    <script>
+      let n = 0;
+      function sumar(){ n++; document.getElementById('contador').textContent = n; }
+      function reiniciar(){ n = 0; document.getElementById('contador').textContent = n; }
+    </script>
+    <div class="nota">JavaScript es el lenguaje que da interactividad a las
+    paginas (HTML estructura, CSS estiliza, JS da comportamiento).</div>
+    <a class="volver" href="index.html">&larr; Volver al indice</a>
+  </main>
+</body>
+</html>

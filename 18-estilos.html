@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>18 - Estilos: en linea e internos</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* Estilo comun y sencillo para todas las practicas */
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+           margin: 0; color: #222; background: #fafafa; }
+    header.tema { background: #4a235a; color: #fff; padding: 18px 24px; }
+    header.tema h1 { margin: 0 0 4px; font-size: 22px; }
+    header.tema p { margin: 0; color: #e8def5; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 24px; }
+    .nota { background: #f3ecfb; border-left: 4px solid #7d3c98;
+            padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+    a.volver { display: inline-block; margin-top: 28px; color: #7d3c98; }
+  </style>
+</head>
+<body>
+  <header class="tema">
+    <h1>18. Estilos: en linea e internos</h1>
+    <p>Las dos primeras formas de aplicar CSS.</p>
+  </header>
+  <main>
+    <!-- 1) En linea: atributo style en la etiqueta -->
+    <p style="color:#7d3c98; font-weight:bold;">
+      Estilo EN LINEA con el atributo style.</p>
+    <!-- 2) Interno: bloque <style> en el head o en el body -->
+    <style>
+      .interno { color:#fff; background:#4a235a; padding:8px; border-radius:6px; }
+    </style>
+    <p class="interno">Estilo INTERNO usando una clase en un bloque &lt;style&gt;.</p>
+    <div class="nota">La tercera forma (CSS externo) se ve en la practica 19.</div>
+    <a class="volver" href="index.html">&larr; Volver al indice</a>
+  </main>
+</body>
+</html>

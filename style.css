@@ -1,0 +1,9 @@
+/* Hoja de estilos externa de ejemplo (practica 19) */
+.caja-demo {
+  background: #f3ecfb;
+  color: #2c2c34;
+  border: 2px solid #7d3c98;
+  border-radius: 10px;
+  padding: 20px;        /* espacio interior */
+  margin: 16px 0;       /* espacio exterior */
+}

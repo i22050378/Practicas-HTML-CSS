@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practicas de HTML y CSS - Manuel A. Macias</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin:0; color:#222;
+           background:#fafafa; }
+    header { background: linear-gradient(135deg,#2d1b40,#4a235a);
+             color:#fff; padding:40px 24px; }
+    header h1 { margin:0 0 6px; font-size:26px; }
+    header p  { margin:0; color:#e8def5; }
+    main { max-width:900px; margin:28px auto; padding:0 24px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+            gap:14px; }
+    .card { display:flex; align-items:center; gap:12px; text-decoration:none;
+            background:#fff; border:1px solid #d8c5ec; border-radius:10px;
+            padding:14px 16px; color:#2c2c34; transition:.15s; }
+    .card:hover { border-color:#7d3c98; box-shadow:0 3px 10px rgba(74,35,90,.15);
+                  transform:translateY(-2px); }
+    .num { background:#4a235a; color:#fff; font-weight:bold; border-radius:8px;
+           min-width:34px; height:34px; display:flex; align-items:center;
+           justify-content:center; }
+    .txt { font-size:15px; }
+    footer { text-align:center; color:#777; font-size:13px; margin:30px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Practicas de HTML y CSS</h1>
+    <p>Manuel Alejandro Macias Hernandez &middot; Desarrollo de Aplicaciones Web</p>
+  </header>
+  <main>
+    <p>Coleccion de practicas que cubren los temas del curso de HTML y CSS.
+       Da clic en cualquiera para abrirla.</p>
+    <div class="grid">
+      <a class="card" href="01-estructura-basica.html">
+        <span class="num">01</span>
+        <span class="txt">Estructura basica de HTML</span>
+      </a>
+      <a class="card" href="02-encabezados.html">
+        <span class="num">02</span>
+        <span class="txt">Encabezados (h1 a h6)</span>
+      </a>
+      <a class="card" href="03-parrafos.html">
+        <span class="num">03</span>
+        <span class="txt">Parrafos y saltos de linea</span>
+      </a>
+      <a class="card" href="04-atributos.html">
+        <span class="num">04</span>
+        <span class="txt">Atributos</span>
+      </a>
+      <a class="card" href="05-formato.html">
+        <span class="num">05</span>
+        <span class="txt">Formato de texto</span>
+      </a>
+      <a class="card" href="06-comentarios.html">
+        <span class="num">06</span>
+        <span class="txt">Comentarios en HTML</span>
+      </a>
+      <a class="card" href="07-enlaces.html">
+        <span class="num">07</span>
+        <span class="txt">Enlaces (links)</span>
+      </a>
+      <a class="card" href="08-imagenes.html">
+        <span class="num">08</span>
+        <span class="txt">Imagenes</span>
+      </a>
+      <a class="card" href="09-tablas.html">
+        <span class="num">09</span>
+        <span class="txt">Tablas</span>
+      </a>
+      <a class="card" href="10-listas.html">
+        <span class="num">10</span>
+        <span class="txt">Listas</span>
+      </a>
+      <a class="card" href="11-bloque-y-linea.html">
+        <span class="num">11</span>
+        <span class="txt">Elementos de bloque y en linea</span>
+      </a>
+      <a class="card" href="12-clases-e-id.html">
+        <span class="num">12</span>
+        <span class="txt">Clases e Id</span>
+      </a>
+      <a class="card" href="13-botones.html">
+        <span class="num">13</span>
+        <span class="txt">Botones</span>
+      </a>
+      <a class="card" href="14-formularios.html">
+        <span class="num">14</span>
+        <span class="txt">Formularios</span>
+      </a>
+      <a class="card" href="15-iframes.html">
+        <span class="num">15</span>
+        <span class="txt">Iframes</span>
+      </a>
+      <a class="card" href="16-favicon-y-titulo.html">
+        <span class="num">16</span>
+        <span class="txt">Favicon y titulo de la pagina</span>
+      </a>
+      <a class="card" href="17-colores.html">
+        <span class="num">17</span>
+        <span class="txt">Colores</span>
+      </a>
+      <a class="card" href="18-estilos.html">
+        <span class="num">18</span>
+        <span class="txt">Estilos: en linea e internos</span>
+      </a>
+      <a class="card" href="19-css-externo.html">
+        <span class="num">19</span>
+        <span class="txt">CSS externo y modelo de caja</span>
+      </a>
+      <a class="card" href="20-diseno-flexbox.html">
+        <span class="num">20</span>
+        <span class="txt">Diseno con Flexbox</span>
+      </a>
+      <a class="card" href="21-responsivo.html">
+        <span class="num">21</span>
+        <span class="txt">Diseno responsivo</span>
+      </a>
+      <a class="card" href="22-javascript.html">
+        <span class="num">22</span>
+        <span class="txt">JavaScript basico</span>
+      </a>
+    </div>
+  </main>
+  <footer>Practicas W3 &middot; HTML y CSS</footer>
+</body>
+</html>

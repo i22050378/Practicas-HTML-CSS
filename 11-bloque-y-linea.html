@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11 - Elementos de bloque y en linea</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* Estilo comun y sencillo para todas las practicas */
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+           margin: 0; color: #222; background: #fafafa; }
+    header.tema { background: #4a235a; color: #fff; padding: 18px 24px; }
+    header.tema h1 { margin: 0 0 4px; font-size: 22px; }
+    header.tema p { margin: 0; color: #e8def5; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 24px; }
+    .nota { background: #f3ecfb; border-left: 4px solid #7d3c98;
+            padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+    a.volver { display: inline-block; margin-top: 28px; color: #7d3c98; }
+  </style>
+</head>
+<body>
+  <header class="tema">
+    <h1>11. Elementos de bloque y en linea</h1>
+    <p>La diferencia entre div y span.</p>
+  </header>
+  <main>
+    <!-- block ocupa toda la fila; inline solo el espacio de su contenido -->
+    <p>Un <strong>div</strong> es de bloque: empieza en una linea nueva.</p>
+    <div style="background:#e8def5; padding:8px;">Bloque 1 (div)</div>
+    <div style="background:#d8c5ec; padding:8px;">Bloque 2 (div)</div>
+    <p>Un <span style="background:#e8def5;">span</span> es en linea: se queda
+       <span style="background:#d8c5ec;">dentro del texto</span> sin romper la fila.</p>
+    <a class="volver" href="index.html">&larr; Volver al indice</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 - Atributos</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* Estilo comun y sencillo para todas las practicas */
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+           margin: 0; color: #222; background: #fafafa; }
+    header.tema { background: #4a235a; color: #fff; padding: 18px 24px; }
+    header.tema h1 { margin: 0 0 4px; font-size: 22px; }
+    header.tema p { margin: 0; color: #e8def5; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 24px; }
+    .nota { background: #f3ecfb; border-left: 4px solid #7d3c98;
+            padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+    a.volver { display: inline-block; margin-top: 28px; color: #7d3c98; }
+  </style>
+</head>
+<body>
+  <header class="tema">
+    <h1>04. Atributos</h1>
+    <p>Informacion extra que se agrega a las etiquetas.</p>
+  </header>
+  <main>
+    <!-- Los atributos van dentro de la etiqueta de apertura: nombre="valor" -->
+    <p title="Soy un texto que aparece al pasar el mouse">
+      Pasa el cursor sobre este parrafo (atributo <strong>title</strong>).</p>
+    <p>El enlace usa el atributo <strong>href</strong>:
+      <a href="https://developer.mozilla.org" target="_blank"
+         rel="noopener">documentacion MDN</a>.</p>
+    <p>La imagen usa <strong>src</strong> y <strong>alt</strong>:</p>
+    <img src="https://via.placeholder.com/120x80?text=Demo" alt="Imagen de ejemplo"
+         width="120" height="80">
+    <div class="nota">El atributo <strong>alt</strong> describe la imagen y es
+    importante para accesibilidad y por si la imagen no carga.</div>
+    <a class="volver" href="index.html">&larr; Volver al indice</a>
+  </main>
+</body>
+</html>

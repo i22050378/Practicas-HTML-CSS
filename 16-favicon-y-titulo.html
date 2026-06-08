@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>16 - Favicon y titulo de la pagina</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* Estilo comun y sencillo para todas las practicas */
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6;
+           margin: 0; color: #222; background: #fafafa; }
+    header.tema { background: #4a235a; color: #fff; padding: 18px 24px; }
+    header.tema h1 { margin: 0 0 4px; font-size: 22px; }
+    header.tema p { margin: 0; color: #e8def5; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 24px; }
+    .nota { background: #f3ecfb; border-left: 4px solid #7d3c98;
+            padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+    a.volver { display: inline-block; margin-top: 28px; color: #7d3c98; }
+  </style>
+</head>
+<body>
+  <header class="tema">
+    <h1>16. Favicon y titulo de la pagina</h1>
+    <p>El icono y el nombre que ve la pestana del navegador.</p>
+  </header>
+  <main>
+    <!-- El title va en el head; el favicon es el icono de la pestana -->
+    <p>Mira la <strong>pestana</strong> del navegador: muestra el titulo
+       "16 - Favicon y titulo de la pagina" y un pequeno icono morado.</p>
+    <p>El titulo se define con <code>&lt;title&gt;</code> dentro del
+       <code>&lt;head&gt;</code>.</p>
+    <p>El favicon se define con
+       <code>&lt;link rel="icon" href="favicon.svg"&gt;</code>.</p>
+    <div class="nota">En este proyecto el favicon es el archivo
+    <strong>favicon.svg</strong> que esta en la misma carpeta.</div>
+    <a class="volver" href="index.html">&larr; Volver al indice</a>
+  </main>
+</body>
+</html>
